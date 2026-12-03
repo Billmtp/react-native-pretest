@@ -133,10 +133,10 @@ kết quả hiển thị Chưa lưu nội dung
 
 ## THÔNG TIN NỘP BÀI
 
-- GitHub repository: https://github.com/Billmtp/react-native-pretest
+- GitHub repository: https://github.com/Billmtp/react-native-pretest/tree/main
 - Commit khi hết giờ: [Chưa trả lời]
-- Đã đưa App.js: Chưa xác nhận
-- Đã đưa TRA_LOI.md: Chưa xác nhận
-- Đã bổ sung README.md: Chưa xác nhận
+- Đã đưa App.js: Có
+- Đã đưa TRA_LOI.md: Có
+- Đã bổ sung README.md: Có
 
 > Lưu ý: ghi rõ "Chưa kiểm chứng" nếu chưa thực hiện ca kiểm thử thực tế.
