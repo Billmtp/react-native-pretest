@@ -133,7 +133,7 @@ kết quả hiển thị Chưa lưu nội dung
 
 ## THÔNG TIN NỘP BÀI
 
-- GitHub repository: [Chưa trả lời]
+- GitHub repository: https://github.com/Billmtp/react-native-pretest
 - Commit khi hết giờ: [Chưa trả lời]
 - Đã đưa App.js: Chưa xác nhận
 - Đã đưa TRA_LOI.md: Chưa xác nhận
